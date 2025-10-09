@@ -101,14 +101,14 @@ debugger
 //Used chatgpt to ask for more clarity on the question because I was having trouble comprehending what was being asked here
 const rotate = (str, num) => {
   let newstr = ""
-  let slicedstr = str.slice(num - 1, str.length)
-  let revSliced = str.slice(0, num - 1)
+  let slicedstr = str.slice(str.length - num)
+  let revSliced = str.slice(0, str.length - num)
 
   newstr += slicedstr
   newstr += revSliced
   return newstr
 };
-console.log(rotate("hello", 3))
+
 module.exports = {
   measureRain,
   happyBirthdayPet,
