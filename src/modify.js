@@ -10,17 +10,14 @@ const wildlyBiasedReview = (location) => {
 
 const getWeatherReport = (temperature) => {
   if (temperature > 90) {
-    const weatherReport = "It's hot and gross out.";
+    const weatherReport = "It's hot and gross out.\nAnd that's your report!";
     console.log(weatherReport);
-    console.log("And that's your report!");
   } else if (temperature > 70) {
-    const weatherReport = "It's really nice!";
+    const weatherReport = "It's really nice!\nAnd that's your report!";
     console.log(weatherReport);
-    console.log("And that's your report!");
   } else if (temperature < 32) {
-    const weatherReport = "Wow, it's cold out.";
+    const weatherReport = "Wow, it's cold out.\nAnd that's your report!";
     console.log(weatherReport);
-    console.log("And that's your report!");
   }
 };
 
