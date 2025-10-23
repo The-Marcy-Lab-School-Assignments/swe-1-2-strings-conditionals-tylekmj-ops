@@ -1,14 +1,27 @@
 {
   "testScores": {
+<<<<<<< HEAD
     "Debug Tests": {
       "DeTe1": 1,
       "DeTe2": 1,
       "DeTe3": 1,
       "DeTe4": 1
+=======
+    "From Scratch Tests": {
+      "FrScTe1": 0,
+      "FrScTe2": 1,
+      "FrScTe3": 0,
+      "FrScTe4": 1,
+      "FrScTe5": 1,
+      "FrScTe6": 0,
+      "FrScTe7": 0,
+      "FrScTe8": 1
+>>>>>>> 6014a7bc74d6f2abbfccc78a8657442a77985e45
     },
     "Modify Tests": {
       "MoTe1": 1,
       "MoTe2": 1,
+<<<<<<< HEAD
       "MoTe3": 1
     },
     "From Scratch Tests": {
@@ -20,6 +33,15 @@
       "FrScTe6": 1,
       "FrScTe7": 1,
       "FrScTe8": 1
+=======
+      "MoTe3": 0
+    },
+    "Debug Tests": {
+      "DeTe1": 0,
+      "DeTe2": 0,
+      "DeTe3": 1,
+      "DeTe4": 1
+>>>>>>> 6014a7bc74d6f2abbfccc78a8657442a77985e45
     }
   },
   "idToTestNameHash": {
@@ -57,9 +79,16 @@
     "From Scratch Tests rotate - rotates string characters by specified amount": "FrScTe8"
   },
   "humanReadable": {
+<<<<<<< HEAD
     "Debug Tests": "4/4",
     "finalTestScore": "FINAL SCORE: 15/15",
     "Modify Tests": "3/3",
     "From Scratch Tests": "8/8"
+=======
+    "From Scratch Tests": "4/8",
+    "finalTestScore": "FINAL SCORE: 8/15",
+    "Modify Tests": "2/3",
+    "Debug Tests": "2/4"
+>>>>>>> 6014a7bc74d6f2abbfccc78a8657442a77985e45
   }
 }
