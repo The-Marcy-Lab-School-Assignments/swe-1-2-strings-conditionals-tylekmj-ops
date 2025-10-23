@@ -20,7 +20,7 @@ const rounderSwitch = (float, roundingSetting) => {
     case "down":
       return Math.floor(float);
     case "honest":
-      return Math.round(float);
+      return Math.round(float)
   }
 };
 
